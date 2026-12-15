@@ -1,0 +1,28 @@
+{
+  "title": "Una página que no es la portada declara la portada como oficial",
+  "mode": "dir",
+  "engine": false,
+  "variants": {
+    "broken": {
+      "expect": [
+        "P5.canonical-to-home"
+      ]
+    },
+    "broken-relative": {
+      "expect": [
+        "P5.canonical-to-home"
+      ]
+    },
+    "sane": {
+      "expect": []
+    },
+    "sane-404-page": {
+      "expect": []
+    },
+    "broken-two-pages": {
+      "expect": [
+        "P5.canonical-to-home"
+      ]
+    }
+  }
+}

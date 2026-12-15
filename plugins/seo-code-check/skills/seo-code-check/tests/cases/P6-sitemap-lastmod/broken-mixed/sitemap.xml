@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://example.com/</loc>
+    <lastmod>{{NOW}}</lastmod>
+  </url>
+  <url>
+    <loc>https://example.com/about/</loc>
+    <lastmod>{{NOW}}</lastmod>
+  </url>
+  <url>
+    <loc>https://example.com/contact/</loc>
+    <lastmod>{{NOW}}</lastmod>
+  </url>
+  <url>
+    <loc>https://example.com/blog/first-post/</loc>
+    <lastmod>2026-02-03T09:15:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://example.com/blog/second-post/</loc>
+    <lastmod>2026-04-20T16:40:00.000Z</lastmod>
+  </url>
+</urlset>

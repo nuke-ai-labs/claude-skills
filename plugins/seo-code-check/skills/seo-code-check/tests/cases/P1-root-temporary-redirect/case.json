@@ -1,0 +1,36 @@
+{
+  "title": "La raíz redirige con un estado temporal a la dirección oficial (_redirects)",
+  "mode": "dir",
+  "engine": false,
+  "variants": {
+    "broken": {
+      "expect": [
+        "P1.redirects"
+      ]
+    },
+    "broken-no-status": {
+      "expect": [
+        "P1.redirects"
+      ]
+    },
+    "broken-307": {
+      "expect": [
+        "P1.redirects"
+      ]
+    },
+    "sane": {
+      "expect": []
+    },
+    "sane-308": {
+      "expect": []
+    },
+    "sane-fragment": {
+      "expect": []
+    },
+    "broken-fragment": {
+      "expect": [
+        "P1.redirects"
+      ]
+    }
+  }
+}

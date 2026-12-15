@@ -1,0 +1,24 @@
+{
+  "title": "El sitio compilado no trae sitemap",
+  "mode": "dir",
+  "engine": true,
+  "variants": {
+    "broken": {
+      "expect": [
+        "SEO01158"
+      ],
+      "remove": [
+        "sitemap.xml"
+      ]
+    },
+    "sane": {
+      "expect": []
+    },
+    "sane-sitemap-index": {
+      "expect": [],
+      "remove": [
+        "sitemap.xml"
+      ]
+    }
+  }
+}

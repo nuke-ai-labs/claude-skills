@@ -1,0 +1,5 @@
+https://:project.pages.dev/*
+  X-Frame-Options: DENY
+
+https://:version.:project.pages.dev/*
+  X-Frame-Options: DENY

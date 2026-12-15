@@ -1,0 +1,18 @@
+{
+  "title": "El sitemap lista una dirección cuya canónica es otra",
+  "mode": "dir",
+  "engine": false,
+  "variants": {
+    "broken": {
+      "expect": [
+        "P4.sitemap-canonical"
+      ]
+    },
+    "sane": {
+      "expect": []
+    },
+    "sane-encoded-path": {
+      "expect": []
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "title": "La raíz es una página de salto con meta refresh y nada la sustituye por un redirect real",
+  "mode": "dir",
+  "engine": false,
+  "variants": {
+    "broken": {
+      "expect": [
+        "P1.meta-refresh"
+      ]
+    },
+    "sane": {
+      "expect": []
+    }
+  }
+}

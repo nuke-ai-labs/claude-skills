@@ -1,0 +1,15 @@
+{
+  "title": "Sitio servido: una dirección que el sitio enlaza responde 500",
+  "mode": "url",
+  "engine": false,
+  "variants": {
+    "broken": {
+      "expect": [
+        "P8.server-error"
+      ]
+    },
+    "sane": {
+      "expect": []
+    }
+  }
+}

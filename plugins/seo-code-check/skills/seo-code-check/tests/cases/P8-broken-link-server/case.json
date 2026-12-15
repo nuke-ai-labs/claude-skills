@@ -1,0 +1,23 @@
+{
+  "title": "Sitio servido: un enlace interno o una dirección del sitemap responde 404",
+  "mode": "url",
+  "engine": false,
+  "variants": {
+    "broken": {
+      "expect": [
+        "P8.broken-link"
+      ]
+    },
+    "broken-sitemap": {
+      "expect": [
+        "P8.broken-link"
+      ]
+    },
+    "sane": {
+      "expect": []
+    },
+    "sane-accented-path": {
+      "expect": []
+    }
+  }
+}

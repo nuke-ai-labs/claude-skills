@@ -1,0 +1,10 @@
+{
+  "baseUrl": "https://example.com",
+  "platform": "cloudflare-pages",
+  "ignore": [
+    {
+      "rule": "P2",
+      "reason": "El noindex de pages.dev lo pone functions/_middleware.ts, no _headers."
+    }
+  ]
+}

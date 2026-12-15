@@ -1,0 +1,18 @@
+{
+  "title": "Evento sin fecha ni lugar; los demás tipos no cuentan",
+  "mode": "dir",
+  "engine": true,
+  "variants": {
+    "broken": {
+      "expect": [
+        "SEO00232.Event"
+      ]
+    },
+    "sane": {
+      "expect": []
+    },
+    "sane-other-type": {
+      "expect": []
+    }
+  }
+}

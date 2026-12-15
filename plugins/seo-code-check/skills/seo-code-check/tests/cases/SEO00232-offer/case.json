@@ -1,0 +1,15 @@
+{
+  "title": "Oferta sin precio ni moneda",
+  "mode": "dir",
+  "engine": true,
+  "variants": {
+    "broken": {
+      "expect": [
+        "SEO00232.Offer"
+      ]
+    },
+    "sane": {
+      "expect": []
+    }
+  }
+}

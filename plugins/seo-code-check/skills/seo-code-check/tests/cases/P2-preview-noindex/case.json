@@ -1,0 +1,49 @@
+{
+  "title": "Los dominios *.pages.dev (alias y previews) no llevan noindex",
+  "mode": "dir",
+  "engine": false,
+  "variants": {
+    "broken-no-headers": {
+      "expect": [
+        "P2.pages-dev-alias",
+        "P2.pages-dev-previews"
+      ],
+      "remove": [
+        "_headers"
+      ]
+    },
+    "broken-alias-only": {
+      "expect": [
+        "P2.pages-dev-previews"
+      ]
+    },
+    "broken-previews-only": {
+      "expect": [
+        "P2.pages-dev-alias"
+      ]
+    },
+    "broken-other-header": {
+      "expect": [
+        "P2.pages-dev-alias",
+        "P2.pages-dev-previews"
+      ]
+    },
+    "sane": {
+      "expect": []
+    },
+    "sane-wildcard": {
+      "expect": []
+    },
+    "sane-named-project": {
+      "expect": []
+    },
+    "sane-repeated-header": {
+      "expect": []
+    },
+    "broken-named-alias-only": {
+      "expect": [
+        "P2.pages-dev-previews"
+      ]
+    }
+  }
+}

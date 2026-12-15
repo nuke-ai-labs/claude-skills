@@ -1,0 +1,8 @@
+{
+  "name": "seo-code-check-engine",
+  "private": true,
+  "description": "Pinned third-party checker. Only ever installed and run inside the Docker image.",
+  "dependencies": {
+    "@capgo/seo-checker": "0.0.13"
+  }
+}

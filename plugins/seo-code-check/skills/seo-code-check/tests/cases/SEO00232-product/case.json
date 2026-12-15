@@ -1,0 +1,15 @@
+{
+  "title": "Producto sin nombre ni oferta en los datos estructurados",
+  "mode": "dir",
+  "engine": true,
+  "variants": {
+    "broken": {
+      "expect": [
+        "SEO00232.Product"
+      ]
+    },
+    "sane": {
+      "expect": []
+    }
+  }
+}

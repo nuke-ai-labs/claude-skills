@@ -1,0 +1,12 @@
+{
+  "name": "nuke-ai",
+  "owner": { "name": "Nuke AI" },
+  "description": "Skills de Claude Code del equipo de Nuke AI",
+  "plugins": [
+    {
+      "name": "seo-code-check",
+      "source": "./plugins/seo-code-check",
+      "description": "Revisa el SEO técnico de un sitio compilado antes de publicarlo"
+    }
+  ]
+}

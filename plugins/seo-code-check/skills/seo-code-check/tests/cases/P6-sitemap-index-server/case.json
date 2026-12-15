@@ -1,0 +1,29 @@
+{
+  "title": "Sitio servido con índice de sitemaps: se leen los sitemaps hijos",
+  "mode": "url",
+  "engine": false,
+  "variants": {
+    "broken": {
+      "expect": [
+        "P6.lastmod-build-time"
+      ],
+      "remove": [
+        "sitemap.xml"
+      ]
+    },
+    "broken-child-lists-missing-page": {
+      "expect": [
+        "P8.broken-link"
+      ],
+      "remove": [
+        "sitemap.xml"
+      ]
+    },
+    "sane": {
+      "expect": [],
+      "remove": [
+        "sitemap.xml"
+      ]
+    }
+  }
+}

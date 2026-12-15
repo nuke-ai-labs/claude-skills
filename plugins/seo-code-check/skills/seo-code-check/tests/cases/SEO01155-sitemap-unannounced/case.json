@@ -1,0 +1,15 @@
+{
+  "title": "robots.txt no anuncia el sitemap",
+  "mode": "dir",
+  "engine": true,
+  "variants": {
+    "broken": {
+      "expect": [
+        "SEO01155"
+      ]
+    },
+    "sane": {
+      "expect": []
+    }
+  }
+}

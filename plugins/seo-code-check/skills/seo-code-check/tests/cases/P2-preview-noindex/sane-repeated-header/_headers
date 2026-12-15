@@ -1,0 +1,6 @@
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+  X-Robots-Tag: noarchive
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex

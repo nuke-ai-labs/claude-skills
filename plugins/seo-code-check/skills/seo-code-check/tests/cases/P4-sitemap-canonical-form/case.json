@@ -1,0 +1,36 @@
+{
+  "title": "El sitemap escribe una dirección de otra forma que su canónica (www, http, barra final, .html)",
+  "mode": "dir",
+  "engine": false,
+  "variants": {
+    "broken-www": {
+      "expect": [
+        "P4.sitemap-canonical-form"
+      ]
+    },
+    "broken-http": {
+      "expect": [
+        "P4.sitemap-canonical-form"
+      ]
+    },
+    "broken-trailing-slash": {
+      "expect": [
+        "P4.sitemap-canonical-form"
+      ]
+    },
+    "broken-html-suffix": {
+      "expect": [
+        "P4.sitemap-canonical-form"
+      ]
+    },
+    "sane": {
+      "expect": []
+    },
+    "sane-root-without-slash": {
+      "expect": []
+    },
+    "sane-www-relative-canonical": {
+      "expect": []
+    }
+  }
+}

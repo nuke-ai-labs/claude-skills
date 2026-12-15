@@ -1,0 +1,28 @@
+{
+  "title": "Dos páginas declaran la misma dirección oficial",
+  "mode": "dir",
+  "engine": true,
+  "variants": {
+    "broken": {
+      "expect": [
+        "SEO00094"
+      ]
+    },
+    "sane": {
+      "expect": []
+    },
+    "broken-same-as-p5": {
+      "expect": [
+        "P5.canonical-to-home"
+      ]
+    },
+    "sane-404-shares-canonical": {
+      "expect": []
+    },
+    "broken-three-pages": {
+      "expect": [
+        "SEO00094"
+      ]
+    }
+  }
+}

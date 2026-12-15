@@ -1,0 +1,17 @@
+{
+  "title": "El redirect temporal de la raíz solo es P1 si el destino es una dirección que el sitio declara oficial",
+  "mode": "dir",
+  "engine": false,
+  "variants": {
+    "broken-official": {
+      "expect": [
+        "P1.redirects"
+      ]
+    },
+    "sane-not-official": {
+      "expect": [
+        "P4.root-in-sitemap"
+      ]
+    }
+  }
+}

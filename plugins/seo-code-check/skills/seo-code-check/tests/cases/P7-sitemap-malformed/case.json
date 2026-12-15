@@ -1,0 +1,15 @@
+{
+  "title": "El sitemap no es XML válido",
+  "mode": "dir",
+  "engine": false,
+  "variants": {
+    "broken": {
+      "expect": [
+        "P7.sitemap-malformed"
+      ]
+    },
+    "sane": {
+      "expect": []
+    }
+  }
+}

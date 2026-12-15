@@ -1,0 +1,20 @@
+{
+  "title": "El sitemap lista la raíz que redirige, o le falta el destino",
+  "mode": "dir",
+  "engine": false,
+  "variants": {
+    "broken-lists-root": {
+      "expect": [
+        "P4.root-in-sitemap"
+      ]
+    },
+    "broken-missing-target": {
+      "expect": [
+        "P4.root-in-sitemap"
+      ]
+    },
+    "sane": {
+      "expect": []
+    }
+  }
+}

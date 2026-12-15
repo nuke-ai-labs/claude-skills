@@ -1,0 +1,97 @@
+{
+  "title": "Las fechas del sitemap son la hora de la compilación (todas, o las de las páginas fijas)",
+  "mode": "dir",
+  "engine": false,
+  "variants": {
+    "broken": {
+      "expect": [
+        "P6.lastmod-build-time"
+      ]
+    },
+    "broken-same-minute": {
+      "expect": [
+        "P6.lastmod-build-time"
+      ]
+    },
+    "sane-no-lastmod": {
+      "expect": []
+    },
+    "sane-real-dates": {
+      "expect": []
+    },
+    "broken-mixed": {
+      "expect": [
+        "P6.lastmod-generation-time"
+      ],
+      "stampNow": [
+        "sitemap.xml"
+      ]
+    },
+    "sane-bulk-same-minute": {
+      "expect": []
+    },
+    "broken-across-minute": {
+      "expect": [
+        "P6.lastmod-build-time"
+      ]
+    },
+    "broken-time-zones": {
+      "expect": [
+        "P6.lastmod-build-time"
+      ]
+    },
+    "sane-recent-real-dates": {
+      "expect": [],
+      "stampNow": [
+        "sitemap.xml"
+      ]
+    },
+    "broken-all-now": {
+      "expect": [
+        "P6.lastmod-build-time"
+      ],
+      "stampNow": [
+        "sitemap.xml"
+      ]
+    },
+    "sane-same-day-few": {
+      "expect": [],
+      "stampNow": [
+        "sitemap.xml"
+      ]
+    },
+    "broken-same-day-many": {
+      "expect": [
+        "P6.lastmod-build-time"
+      ],
+      "stampNow": [
+        "sitemap.xml"
+      ]
+    },
+    "sane-one-commit-before-build": {
+      "expect": [],
+      "stampNow": [
+        "sitemap.xml"
+      ]
+    },
+    "broken-mixed-built-earlier": {
+      "expect": [
+        "P6.lastmod-generation-time"
+      ],
+      "stampNow": [
+        "sitemap.xml"
+      ]
+    },
+    "sane-same-day-many-old": {
+      "expect": []
+    },
+    "broken-mixed-whole-seconds": {
+      "expect": [
+        "P6.lastmod-generation-time"
+      ],
+      "stampNow": [
+        "sitemap.xml"
+      ]
+    }
+  }
+}

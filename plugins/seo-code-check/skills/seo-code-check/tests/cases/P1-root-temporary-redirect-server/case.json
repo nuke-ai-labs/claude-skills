@@ -1,0 +1,15 @@
+{
+  "title": "Sitio servido: «/» responde 302 hacia la dirección oficial",
+  "mode": "url",
+  "engine": false,
+  "variants": {
+    "broken": {
+      "expect": [
+        "P1.observed"
+      ]
+    },
+    "sane": {
+      "expect": []
+    }
+  }
+}

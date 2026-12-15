@@ -1,0 +1,30 @@
+{
+  "title": "La raíz redirige a un idioma y x-default apunta a otro",
+  "mode": "dir",
+  "engine": false,
+  "variants": {
+    "broken-html": {
+      "expect": [
+        "P4.x-default"
+      ]
+    },
+    "broken-sitemap": {
+      "expect": [
+        "P4.x-default"
+      ]
+    },
+    "sane": {
+      "expect": []
+    },
+    "broken-other-page": {
+      "expect": [
+        "P4.x-default"
+      ]
+    },
+    "broken-other-sitemap-entry": {
+      "expect": [
+        "P4.x-default"
+      ]
+    }
+  }
+}
