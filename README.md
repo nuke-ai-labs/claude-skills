@@ -7,7 +7,7 @@ Marketplace de plugins del equipo.
 En Claude Code:
 
 ```
-/plugin marketplace add nuke-ai/claude-skills
+/plugin marketplace add nuke-ai-labs/claude-skills
 /plugin install seo-code-check@nuke-ai
 ```
 
