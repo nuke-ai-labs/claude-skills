@@ -1,6 +1,6 @@
 # Skills de Nuke AI para Claude Code
 
-Marketplace de plugins del equipo.
+Marketplace de plugins del equipo. Es público: cualquiera lo puede instalar.
 
 ## Instalar
 
@@ -23,3 +23,8 @@ Para recibir cambios: `/plugin marketplace update nuke-ai`.
 
 Una carpeta en `plugins/<nombre>/` con `.claude-plugin/plugin.json` y `skills/<nombre>/SKILL.md`, y su entrada en
 `.claude-plugin/marketplace.json`. Sube la versión del plugin cuando cambies algo. Nada de datos de clientes.
+
+## Licencia
+
+MIT. `seo-code-check` usa [`@capgo/seo-checker`](https://www.npmjs.com/package/@capgo/seo-checker) (MIT) como motor;
+se descarga de npm al construir la imagen de Docker y no viene en este repo.

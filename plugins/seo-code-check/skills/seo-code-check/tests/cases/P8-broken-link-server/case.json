@@ -18,6 +18,25 @@
     },
     "sane-accented-path": {
       "expect": []
+    },
+    "broken-absolute-no-sitemap": {
+      "expect": [
+        "P8.broken-link"
+      ],
+      "remove": [
+        "sitemap.xml"
+      ]
+    },
+    "broken-absolute-root-redirect": {
+      "expect": [
+        "P8.broken-link"
+      ],
+      "remove": [
+        "sitemap.xml"
+      ]
+    },
+    "sane-republished-article": {
+      "expect": []
     }
   }
 }
