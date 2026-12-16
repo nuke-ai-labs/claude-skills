@@ -117,6 +117,7 @@ def take_snapshot(base: str, out: Path, max_pages: int = MAX_PAGES) -> dict:
     queued = {"/"}
     responses: dict[str, dict] = {}
     linked_from: dict[str, str] = {}
+    landing = {"/"}
 
     def enqueue(href: str, from_path: str, source: str | None = None) -> None:
         parts = urlsplit(urljoin("http://site.invalid" + from_path, href))
@@ -173,6 +174,8 @@ def take_snapshot(base: str, out: Path, max_pages: int = MAX_PAGES) -> dict:
         if headers.get("location"):
             record["location"] = headers["location"]
             enqueue(headers["location"], path)
+            if path in landing:
+                landing.add(urlsplit(urljoin("http://site.invalid" + path, headers["location"])).path or "/")
         if headers.get("x-robots-tag"):
             record["xRobotsTag"] = headers["x-robots-tag"]
         responses[path] = record
@@ -188,7 +191,8 @@ def take_snapshot(base: str, out: Path, max_pages: int = MAX_PAGES) -> dict:
             record["notSaved"] = True
             continue
         parsed = parse_html(body.decode("utf-8", errors="replace"))
-        if parsed.canonical:
+        # Only the home page vouches for the domain: an article may name its original on another site.
+        if parsed.canonical and path in landing:
             site_hosts.add(norm_host(urlsplit(parsed.canonical).hostname) or local_host)
         for href in parsed.links:
             enqueue(href, path)

@@ -1,6 +1,7 @@
 {
   "name": "seo-code-check",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Revisa el SEO técnico de un sitio compilado antes de publicarlo",
-  "author": { "name": "Nuke AI" }
+  "author": { "name": "Nuke AI" },
+  "license": "MIT"
 }
